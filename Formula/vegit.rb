@@ -3,7 +3,7 @@ class Vegit < Formula
   desc "Fast git client in the terminal: commit graph, staging, history editing"
   homepage "https://github.com/VegetaAlpha/vegit"
   version "0.1.6"
-  license :cannot_represent
+  license "MIT"
 
   on_macos do
     on_arm do
