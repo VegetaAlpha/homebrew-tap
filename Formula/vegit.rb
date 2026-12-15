@@ -2,24 +2,24 @@
 class Vegit < Formula
   desc "Fast git client in the terminal: commit graph, staging, history editing"
   homepage "https://github.com/VegetaAlpha/vegit"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/VegetaAlpha/vegit/releases/download/v0.1.2/vegit-v0.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "2e852202c99b64e907a7f48d0df4ff5e0fa52c209c60729c6008e218585664d8"
+      url "https://github.com/VegetaAlpha/vegit/releases/download/v0.1.3/vegit-v0.1.3-aarch64-apple-darwin.tar.gz"
+      sha256 "71239c48cb343200339b73d8811c8dd28b7899854afacdb67b169617ad614500"
     end
     on_intel do
-      url "https://github.com/VegetaAlpha/vegit/releases/download/v0.1.2/vegit-v0.1.2-x86_64-apple-darwin.tar.gz"
-      sha256 "3f2ce742cbd92e7c28d1a6be1de95cb2aa387e7c768a98c8ede4ef84969fc0f5"
+      url "https://github.com/VegetaAlpha/vegit/releases/download/v0.1.3/vegit-v0.1.3-x86_64-apple-darwin.tar.gz"
+      sha256 "ee55cd0fe08f69be1755c47f840e2617744315c9b333aa5bafc78f0a349bf0f1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/VegetaAlpha/vegit/releases/download/v0.1.2/vegit-v0.1.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3bc657e7dd2c4ad82f942cb1f2f8fb087eb6766849e1f32e01271523d7b9f6e2"
+      url "https://github.com/VegetaAlpha/vegit/releases/download/v0.1.3/vegit-v0.1.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5e983127364d4396c0159126f0599ad5b019e7659f8b1069f4f295d4504448b9"
     end
   end
 
